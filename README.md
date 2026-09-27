@@ -1,48 +1,23 @@
-# ai-system-log-anomaly-detection
-AI System Log Anomaly Detection Dashboard
-# AI System Log Anomaly Detection Dashboard
+# AI System Log Anomaly Detection
 
-An AI-driven monitoring dashboard that analyzes application and server logs to detect abnormal patterns, classify severity levels, and support proactive system monitoring.
+<p align="center"><strong>A project concept for highlighting unusual patterns in system logs and helping an operator investigate them.</strong></p>
 
-This project focuses on practical log analysis used in real-world DevOps and production environments, rather than synthetic or toy examples.
+## Intended workflow
 
----
+```mermaid
+flowchart LR
+  L[System log records] --> P[Parse and normalize — planned]
+  P --> D[Anomaly detection — planned]
+  D --> A[Explainable alert — planned]
+  A --> O[Operator investigation]
+```
 
-## 🚀 Features
+The diagram is a design overview, not an implemented data pipeline. The repository currently contains project documentation and GitHub support files; it does not include the dashboard, detector, sample dataset, or run instructions.
 
-- Detects anomalies from raw system and application logs  
-- Severity-based classification:
-  - Low (Warnings)
-  - Medium (Timeouts / Access issues)
-  - High (Errors / Failures)
-  - Critical (System-level failures)
-- Ignores normal informational logs
-- Interactive web interface
-- Live deployed demo
+## Intended capabilities
 
----
+The repository description identifies an anomaly-detection dashboard. A complete implementation would need to document supported log formats, detection approach, alert context, and how sensitive log data is handled.
 
-## 🧠 How It Works
+## Before presenting it as runnable
 
-1. User pastes system or application logs
-2. The system scans each log line for risk-related patterns
-3. Anomalies are identified based on keyword presence
-4. Each anomaly is assigned a severity level
-5. Results are displayed in a structured dashboard with summary metrics
-
-This approach mirrors real-world log monitoring tools used for early failure detection.
-
----
-
-## 🛠️ Tech Stack
-
-- Python
-- Gradio
-- Rule-based anomaly detection
-- Hugging Face Spaces (deployment)
-
----
-
-## 📊 Sample Log Analysis
-
-Example input:
+Add the application source, an anonymized sample dataset, setup steps, and an evaluation method that makes false alarms visible. Keep generated alerts as investigation aids rather than automatic incident conclusions.
