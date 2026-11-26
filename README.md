@@ -1,6 +1,7 @@
 # AI System Log Anomaly Detection
 
 <p align="center"><strong>A project concept for highlighting unusual patterns in system logs and helping an operator investigate them.</strong></p>
+**Live link:** [https://huggingface.co/spaces/saragadamkalyan/ai-system-log-anomaly-detection](https://huggingface.co/spaces/saragadamkalyan/ai-system-log-anomaly-detection)
 
 ## Intended workflow
 
@@ -21,3 +22,10 @@ The repository description identifies an anomaly-detection dashboard. A complete
 ## Before presenting it as runnable
 
 Add the application source, an anonymized sample dataset, setup steps, and an evaluation method that makes false alarms visible. Keep generated alerts as investigation aids rather than automatic incident conclusions.
+
+## Architecture
+
+
+![ai-system-log-anomaly-detection architecture map](docs/images/ai-system-log-anomaly-detection-architecture.png)
+
+[Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/ai-system-log-anomaly-detection-architecture.svg)
