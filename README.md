@@ -5,6 +5,8 @@
 <p align="center"><strong>A project concept for highlighting unusual patterns in system logs and helping an operator investigate them.</strong></p>
 **Live link:** [https://huggingface.co/spaces/saragadamkalyan/ai-system-log-anomaly-detection](https://huggingface.co/spaces/saragadamkalyan/ai-system-log-anomaly-detection)
 
+> **Hosted demo status (checked 24 Dec 2026):** The Hugging Face Space is sleeping due to inactivity. The link may need to be started from the Space page before the interface is available.
+
 ## Intended workflow
 
 ```mermaid
